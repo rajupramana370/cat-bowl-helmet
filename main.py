@@ -187,8 +187,10 @@ def draw():
     cv.ellipse(524, 220, 7, 7, INK)
     cv.arc(486, 238, 16, 14, -70, 70, 7, FISH_DARK)
     cv.polygon([(570, 190), (612, 158), (626, 196)], FISH_DARK)
+    # A bubble trail from the fish's mouth: it has no complaints.
     for bx, by, br in ((452, 300, 13), (486, 262, 9), (688, 150, 11),
-                       (716, 196, 8), (420, 210, 9)):
+                       (716, 196, 8), (420, 210, 9), (466, 214, 7),
+                       (442, 188, 10), (424, 158, 13)):
         cv.ellipse(bx, by, br, br, WHITE, alpha=0.75)
     cv.arc(540, 268, 252, 212, 180, 360, 12, INK)
     cv.arc(452, 190, 120, 92, 190, 300, 16, WHITE, alpha=0.8)
